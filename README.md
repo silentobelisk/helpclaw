@@ -1,13 +1,15 @@
+```
+ 🔧  _   _      _        ____ _
+    | | | | ___| |_ __  / ___| | __ ___      __
+    | |_| |/ _ \ | '_ \| |   | |/ _` \ \ /\ / /
+    |  _  |  __/ | |_) | |___| | (_| |\ V  V /
+    |_| |_|\___|_| .__/ \____|_|\__,_| \_/\_/
+                 |_|
+
+    ⚡ Your OpenClaw Fixer ⚡
+```
 
 <p align="center">
-  <pre align="center">
-  🔧  _   _      _        ____ _
-     | | | | ___| |_ __  / ___| | __ ___      __
-     | |_| |/ _ \ | '_ \| |   | |/ _` \ \ /\ / /
-     |  _  |  __/ | |_) | |___| | (_| |\ V  V /
-     |_| |_|\___|_| .__/ \____|_|\__,_| \_/\_/
-                  |_|
-  </pre>
   <strong>Your AI-powered OpenClaw troubleshooting assistant.</strong><br>
   Works with Claude Code, Codex, Copilot, and any AI CLI tool.<br><br>
   <a href="https://discord.gg/clawd">Discord</a> &bull;

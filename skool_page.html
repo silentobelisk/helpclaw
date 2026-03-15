@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HelpClaw — Your AI Troubleshooting Assistant</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    max-width: 720px;
+    margin: 40px auto;
+    padding: 0 20px;
+    color: #1a1a1a;
+    line-height: 1.6;
+    font-size: 16px;
+  }
+  .copy-banner {
+    background: #f0f7ff;
+    border: 1px solid #b3d4fc;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 24px;
+    font-size: 14px;
+    color: #1a56db;
+    text-align: center;
+  }
+  .copy-banner strong { color: #1e40af; }
+  #content {
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 24px 32px;
+    background: #fff;
+  }
+  .resources-section {
+    margin-top: 2em;
+    padding-top: 1em;
+    border-top: 2px solid #e5e7eb;
+  }
+  .resources-section h3 {
+    color: #6b7280;
+    font-size: 0.9em;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+</style>
+</head>
+<body>
+<div class="copy-banner">
+  <strong>Select all content below</strong> (Cmd+A inside the box, or triple-click + Cmd+A) and <strong>paste into Skool's editor</strong>.
+</div>
+<div id="content">
+<h1 style="font-size:2em;margin:1.2em 0 0.6em 0;">𝗛𝗘𝗟𝗣𝗖𝗟𝗔𝗪 — 𝗬𝗢𝗨𝗥 𝗔𝗜 𝗧𝗥𝗢𝗨𝗕𝗟𝗘𝗦𝗛𝗢𝗢𝗧𝗜𝗡𝗚 𝗔𝗦𝗦𝗜𝗦𝗧𝗔𝗡𝗧</h1>
+<p style="margin:0.8em 0;line-height:1.6;">HelpClaw is a repo you download once. When something breaks in OpenClaw, you <code style="background:#f0f0f0;padding:2px 6px;border-radius:3px;font-family:monospace;">cd</code> into it, open your AI tool, and describe the problem. HelpClaw takes over — it walks you through diagnosing and fixing the issue step by step, like a patient friend who actually knows what they're doing.</p>
+<p style="margin:0.8em 0;line-height:1.6;">No setup. No plugins. No configuration. It just works.</p>
+<div style="margin:1em 0;padding:12px 16px;border:1px solid #e0e0e0;border-radius:8px;background:#f9f9f9;"><a href="https://github.com/silentobelisk/helpclaw" style="color:#1a56db;word-break:break-all;">https://github.com/silentobelisk/helpclaw</a></div>
+<hr style="border:none;border-top:1px solid #e0e0e0;margin:1.5em 0;">
+<h2 style="font-size:1.5em;margin:1.2em 0 0.6em 0;">𝗧𝗛𝗘 𝗣𝗥𝗢𝗕𝗟𝗘𝗠</h2>
+<p style="margin:0.8em 0;line-height:1.6;">When something breaks, you're stuck. You're staring at an error message that means nothing to you. You don't know which log file to check, which config value is wrong, or whether you need to update something. And the longer you sit there guessing, the more frustrated you get.</p>
+<p style="margin:0.8em 0;line-height:1.6;">Some of you have asked for help in the Discord, which is great — but sometimes it's 2am and nobody's online. Or the problem is something simple that would take 30 seconds to fix if you just knew where to look.</p>
+<p style="margin:0.8em 0;line-height:1.6;">That's what HelpClaw is for.</p>
+<hr style="border:none;border-top:1px solid #e0e0e0;margin:1.5em 0;">
+<h2 style="font-size:1.5em;margin:1.2em 0 0.6em 0;">𝗧𝗛𝗘 𝗙𝗜𝗫</h2>
+<p style="margin:0.8em 0;line-height:1.6;">HelpClaw is a folder on your computer that turns any AI coding tool into a dedicated OpenClaw support assistant. It works with Claude Code, Codex, Copilot — whatever you're using.</p>
+<p style="margin:0.8em 0;line-height:1.6;">The magic is simple: modern AI tools automatically read instruction files from whatever directory you're in. HelpClaw puts the right files in the right places so that the moment you open your AI tool inside the folder, it already knows it's a troubleshooting assistant. It knows how to talk to you, what questions to ask, where to look for answers, and how to walk you through fixes.</p>
+<p style="margin:0.8em 0;line-height:1.6;">It also comes with <strong>8 pre-written troubleshooting guides</strong> for the most common problems — gateway won't start, bearer token errors, config syntax issues, etc. These work even if your internet is down, because they're just files on your computer.</p>
+<hr style="border:none;border-top:1px solid #e0e0e0;margin:1.5em 0;">
+<h2 style="font-size:1.5em;margin:1.2em 0 0.6em 0;">𝗛𝗢𝗪 𝗧𝗢 𝗨𝗦𝗘 𝗜𝗧</h2>
+<p style="margin:0.8em 0;line-height:1.6;">Three commands. That's the whole setup.</p>
+<pre style="background:#1e1e1e;color:#d4d4d4;padding:16px;border-radius:8px;overflow-x:auto;font-family:monospace;font-size:14px;line-height:1.5;"><code>git clone https://github.com/silentobelisk/helpclaw.git
+cd helpclaw
+claude</code></pre>
+<p style="margin:0.8em 0;line-height:1.6;">Replace <code style="background:#f0f0f0;padding:2px 6px;border-radius:3px;font-family:monospace;">claude</code> with whatever AI tool you use — <code style="background:#f0f0f0;padding:2px 6px;border-radius:3px;font-family:monospace;">codex</code>, <code style="background:#f0f0f0;padding:2px 6px;border-radius:3px;font-family:monospace;">copilot</code>, etc.</p>
+<p style="margin:0.8em 0;line-height:1.6;">Then just tell it what's wrong:</p>
+<blockquote style="border-left:4px solid #e0e0e0;margin:1em 0;padding:0.5em 1em;color:#555;">"My gateway won't start and it says bearer token unavailable"</blockquote>
+<blockquote style="border-left:4px solid #e0e0e0;margin:1em 0;padding:0.5em 1em;color:#555;">"I'm getting command not found when I type openclaw"</blockquote>
+<blockquote style="border-left:4px solid #e0e0e0;margin:1em 0;padding:0.5em 1em;color:#555;">"My Discord bot is online but it's not responding to messages"</blockquote>
+<p style="margin:0.8em 0;line-height:1.6;">HelpClaw asks you the right questions, has you run the right commands, and walks you through the fix one step at a time.</p>
+<hr style="border:none;border-top:1px solid #e0e0e0;margin:1.5em 0;">
+<h2 style="font-size:1.5em;margin:1.2em 0 0.6em 0;">𝗪𝗛𝗔𝗧 𝗛𝗘𝗟𝗣𝗖𝗟𝗔𝗪 𝗗𝗢𝗘𝗦 𝗙𝗢𝗥 𝗬𝗢𝗨</h2>
+<p style="margin:0.8em 0;line-height:1.6;">It follows a 5-step process:</p>
+<ol style="margin:0.5em 0;padding-left:2em;">
+<li><strong>Listens first.</strong> It doesn't jump to conclusions. It makes sure it actually understands your problem before suggesting anything.</li>
+</ol>
+<ol style="margin:0.5em 0;padding-left:2em;">
+<li><strong>Tells you exactly what to run.</strong> It won't say "check your logs." It'll give you the exact command to copy-paste and explain what it does in plain English.</li>
+</ol>
+<ol style="margin:0.5em 0;padding-left:2em;">
+<li><strong>Checks offline fixes first, then live docs.</strong> The repo includes verified solutions for the 8 most common problems. If your issue is more unusual, it pulls from the live OpenClaw docs.</li>
+</ol>
+<ol style="margin:0.5em 0;padding-left:2em;">
+<li><strong>Walks you through the fix.</strong> Numbered steps. One thing at a time. Always backs up your settings before changing anything.</li>
+</ol>
+<ol style="margin:0.5em 0;padding-left:2em;">
+<li><strong>Escalates when it can't solve it.</strong> If HelpClaw is stumped, it drafts a help post for you to drop in the Discord — formatted with all the right info so the community can actually help.</li>
+</ol>
+<hr style="border:none;border-top:1px solid #e0e0e0;margin:1.5em 0;">
+<h2 style="font-size:1.5em;margin:1.2em 0 0.6em 0;">𝗖𝗢𝗠𝗠𝗢𝗡 𝗙𝗜𝗫𝗘𝗦 𝗜𝗡𝗖𝗟𝗨𝗗𝗘𝗗</h2>
+<p style="margin:0.8em 0;line-height:1.6;">The <code style="background:#f0f0f0;padding:2px 6px;border-radius:3px;font-family:monospace;">common-fixes/</code> folder has step-by-step guides for:</p>
+<ul style="margin:0.5em 0;padding-left:2em;">
+<li><strong>Gateway won't start</strong> — crashes, port conflicts, bad config, corrupt install</li>
+<li><strong>Bearer token errors</strong> — auth failures, expired keys, wrong provider</li>
+<li><strong>Config syntax errors</strong> — bad JSON, missing commas, smart quotes from copy-paste</li>
+<li><strong>Slash commands not working</strong> — commands not registered or not responding</li>
+<li><strong>Channel not connecting</strong> — Discord, Telegram, or Slack integration issues</li>
+<li><strong>"openclaw: command not found"</strong> — PATH issues, installation problems</li>
+<li><strong>Version mismatch</strong> — outdated version, how to update or downgrade</li>
+<li><strong>Permission errors</strong> — EACCES, permission denied, sudo issues</li>
+</ul>
+<p style="margin:0.8em 0;line-height:1.6;">These are the problems that come up over and over. Now you have a verified fix for each one sitting right on your computer.</p>
+<hr style="border:none;border-top:1px solid #e0e0e0;margin:1.5em 0;">
+<h2 style="font-size:1.5em;margin:1.2em 0 0.6em 0;">𝗪𝗛𝗔𝗧 𝗜𝗙 𝗠𝗬 𝗔𝗜 𝗧𝗢𝗢𝗟 𝗜𝗦𝗡'𝗧 𝗪𝗢𝗥𝗞𝗜𝗡𝗚 𝗘𝗜𝗧𝗛𝗘𝗥?</h2>
+<p style="margin:0.8em 0;line-height:1.6;">That's the whole point of the <code style="background:#f0f0f0;padding:2px 6px;border-radius:3px;font-family:monospace;">common-fixes/</code> folder. Those are plain markdown files — you can open them in any text editor or web browser and follow the steps yourself. No AI needed. They're written for humans, not just for the AI to read.</p>
+<hr style="border:none;border-top:1px solid #e0e0e0;margin:1.5em 0;">
+<h2 style="font-size:1.5em;margin:1.2em 0 0.6em 0;">𝗪𝗢𝗥𝗞𝗦 𝗪𝗜𝗧𝗛 𝗔𝗡𝗬 𝗔𝗜 𝗧𝗢𝗢𝗟</h2>
+<p style="margin:0.8em 0;line-height:1.6;">HelpClaw isn't locked to one tool. It works with:</p>
+<ul style="margin:0.5em 0;padding-left:2em;">
+<li><strong>Claude Code</strong> — reads <code style="background:#f0f0f0;padding:2px 6px;border-radius:3px;font-family:monospace;">CLAUDE.md</code></li>
+<li><strong>OpenAI Codex</strong> — reads <code style="background:#f0f0f0;padding:2px 6px;border-radius:3px;font-family:monospace;">AGENTS.md</code></li>
+<li><strong>GitHub Copilot</strong> — reads <code style="background:#f0f0f0;padding:2px 6px;border-radius:3px;font-family:monospace;">.github/copilot-instructions.md</code></li>
+<li><strong>Any other AI CLI</strong> that reads instruction files from the working directory</li>
+</ul>
+<p style="margin:0.8em 0;line-height:1.6;">All three files point to the same playbook, so you get the same experience no matter what you use.</p>
+<hr style="border:none;border-top:1px solid #e0e0e0;margin:1.5em 0;">
+<h2 style="font-size:1.5em;margin:1.2em 0 0.6em 0;">𝗛𝗢𝗪 𝗧𝗢 𝗨𝗣𝗗𝗔𝗧𝗘</h2>
+<p style="margin:0.8em 0;line-height:1.6;">When we add new fixes or improve the troubleshooting guides:</p>
+<pre style="background:#1e1e1e;color:#d4d4d4;padding:16px;border-radius:8px;overflow-x:auto;font-family:monospace;font-size:14px;line-height:1.5;"><code>cd helpclaw
+git pull</code></pre>
+<p style="margin:0.8em 0;line-height:1.6;">That's it. You're on the latest version.</p>
+<hr style="border:none;border-top:1px solid #e0e0e0;margin:1.5em 0;">
+<h2 style="font-size:1.5em;margin:1.2em 0 0.6em 0;">𝗡𝗘𝗘𝗗 𝗛𝗘𝗟𝗣 𝗪𝗜𝗧𝗛 𝗛𝗘𝗟𝗣𝗖𝗟𝗔𝗪 𝗜𝗧𝗦𝗘𝗟𝗙?</h2>
+<p style="margin:0.8em 0;line-height:1.6;">If something's wrong with HelpClaw or you want to suggest a new common fix, open an issue on the repo or drop a message in the Discord.</p>
+<hr style="border:none;border-top:1px solid #e0e0e0;margin:1.5em 0;">
+<h3 style="font-size:1.17em;margin:1.2em 0 0.6em 0;">𝗥𝗘𝗦𝗢𝗨𝗥𝗖𝗘𝗦</h3>
+<ul style="margin:0.5em 0;padding-left:2em;">
+<li>HelpClaw repo: https://github.com/silentobelisk/helpclaw</li>
+<li>OpenClaw docs: https://docs.openclaw.ai</li>
+<li>Community Discord: https://discord.gg/clawd</li>
+</ul>
+</div>
+</body>
+</html>
