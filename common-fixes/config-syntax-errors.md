@@ -91,7 +91,10 @@ JSON does NOT support comments. If you added `// this is a comment`, remove it.
 
 2. **Open the file:**
    ```
+   # Mac:
    open ~/.openclaw/openclaw.json
+   # Linux:
+   nano ~/.openclaw/openclaw.json
    ```
 
 3. **Find and fix the error** using the hints above.

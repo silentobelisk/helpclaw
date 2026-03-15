@@ -24,7 +24,10 @@ tail -50 ~/.openclaw/logs/gateway.log
 **Bot not responding at all:**
 1. Check that your bot token is correct in the config:
    ```
+   # Mac:
    open ~/.openclaw/openclaw.json
+   # Linux:
+   nano ~/.openclaw/openclaw.json
    ```
    Look for the Discord section and verify the `token` field.
 

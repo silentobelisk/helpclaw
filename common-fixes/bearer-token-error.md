@@ -17,7 +17,10 @@ cp ~/.openclaw/openclaw.json ~/.openclaw/openclaw.json.bak
 ### Step 2: Open your config file
 
 ```
+# Mac:
 open ~/.openclaw/openclaw.json
+# Linux:
+nano ~/.openclaw/openclaw.json
 ```
 
 ### Step 3: Find the bearer token field

@@ -38,7 +38,10 @@ If this shows an error like `Expecting ',' delimiter`, your JSON is broken.
    ```
 2. Open the file:
    ```
+   # Mac:
    open ~/.openclaw/openclaw.json
+   # Linux:
+   nano ~/.openclaw/openclaw.json
    ```
 3. Look at the line number mentioned in the error. Common issues:
    - Missing comma between fields

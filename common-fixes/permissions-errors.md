@@ -18,7 +18,7 @@ sudo npm install -g openclaw@latest
 **Better long-term fix — use nvm so you never need sudo for npm:**
 1. Install nvm:
    ```
-   curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.0/install.sh | bash
+   curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/master/install.sh | bash
    ```
 2. Close and reopen your terminal
 3. Install Node through nvm:
@@ -74,7 +74,10 @@ If your gateway is configured to use a port below 1024 (like port 80 or 443), yo
 
 1. Open your config:
    ```
+   # Mac:
    open ~/.openclaw/openclaw.json
+   # Linux:
+   nano ~/.openclaw/openclaw.json
    ```
 2. Change the port to something above 1024, like `3000` or `8080`
 3. Restart:

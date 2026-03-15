@@ -52,7 +52,10 @@ For Discord specifically, slash commands can take up to an hour to propagate. If
 
 Double-check that you're typing the command in a channel where the bot is active. Check your config:
 ```
+# Mac:
 open ~/.openclaw/openclaw.json
+# Linux:
+nano ~/.openclaw/openclaw.json
 ```
 Look at the `channels` section and make sure the channel name/ID matches where you're trying to use the command.
 

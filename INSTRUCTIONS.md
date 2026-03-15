@@ -92,7 +92,10 @@ Most members won't know what information is useful. **That's your job** — tell
 - "Can you open your OpenClaw settings file and show me the part where you set up that channel?" Then tell them how:
   > Your settings file lives at `~/.openclaw/openclaw.json`. You can open it by running:
   > ```
+  > # Mac:
   > open ~/.openclaw/openclaw.json
+  > # Linux:
+  > nano ~/.openclaw/openclaw.json
   > ```
   > (This will open it in your default text editor. Just copy the whole thing and paste it to me — I'll find what I need.)
 
